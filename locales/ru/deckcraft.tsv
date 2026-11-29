@@ -13,7 +13,8 @@
 
 	  Fixed date (empty = update automatically):	  Фиксированная дата (пусто = обновлять автоматически):
 	  Footer text:	  Текст нижнего колонтитула:
-	  Present  	  Показ слайдов  
+	  Format:	  Формат:
+	  Present  	Показ слайдов
 	 (not checked)	 (не проверено)
 	 — Edited	 — Изменено
 	(missing)	(отсутствует)
@@ -132,7 +133,7 @@
 	Available formats:	Доступные форматы:
 	Back	Назад
 	Back (Esc)	Назад (Esc)
-	Back or Previous	Назад или предыдущий
+	Back or Previous	Назад (предыдущий слайд)
 	Background\nStyles	Стили\nфона
 	Balanced	Сбалансированное
 	Banded Columns	Чередующиеся столбцы
@@ -143,7 +144,7 @@
 	Before text	Перед текстом
 	Beginning	В начале
 	Berry	Ягода
-	Bevel	Рельеф
+	Bevel	Скос
 	Black Pen	Чёрное перо
 	Black on	Чёрный экран включён
 	Blank Presentation	Пустая презентация
@@ -151,15 +152,15 @@
 	Body sample  {font}	Пример основного текста  {font}
 	Body:	Основной текст:
 	Box and Whisker	Ящик с усами
-	Brick Scene	Кирпичная сцена
+	Brick Scene	Кирпичная стена
 	Briefing	Брифинг
 	Bright room	Яркая комната
 	Brightness {pct}	Яркость {pct}
 	Brightness {pct}%	Яркость {pct}%
 	Bring\nForward	Переместить\nвперед
-	Browse for Themes needs the desktop app for now	Поиск тем пока доступен только в настольном приложении
+	Browse for Themes needs the desktop app for now	Выбор тем из файла пока доступен только в настольном приложении
 	Browse for Themes…	Поиск тем…
-	Browsed at a kiosk (full screen)	Автоматический показ (полный экран)
+	Browsed at a kiosk (full screen)	Автоматический показ в киоске (полный экран)
 	Browsed by an individual (window)	Управляемый пользователем (в окне)
 	Bubble	Пузырьковая
 	Bulleted	Маркированный
@@ -168,7 +169,7 @@
 	Bullets and Numbering…	Список…
 	By	На
 	Camera capture is not available yet	Съемка камерой пока недоступна
-	Capitalize Each Word	Начинать С Прописных
+	Capitalize Each Word	Каждое Слово С Прописной
 	Capitalize first letter of sentences	Делать первые буквы предложений прописными
 	Capitalize names of days	Писать названия дней с прописной буквы
 	Caps	Прописные
@@ -213,7 +214,7 @@
 	Click icon to add media	Щелкните значок, чтобы добавить медиаклип
 	Click icon to add picture	Щелкните значок, чтобы добавить рисунок
 	Click icon to add table	Щелкните значок, чтобы добавить таблицу
-	Click the preview to zoom.	Щёлкните предпросмотр, чтобы увеличить.
+	Click the preview to zoom.	Щёлкните изображение, чтобы увеличить его.
 	Click the slide to take the colour under the pointer	Щелкните слайд, чтобы взять цвет под указателем
 	Click to add first slide	Щёлкните, чтобы добавить первый слайд
 	Click to add notes	Заметки к слайду
@@ -264,7 +265,7 @@
 	Correct accidental use of cAPS LOCK key	Устранять последствия случайного нажатия cAPS LOCK
 	Corrections	Настройка резкости
 	Couldn't save AutoRecover information: {error}	Не удалось сохранить данные автовосстановления: {error}
-	Create Handouts	Создать выдачи
+	Create Handouts	Создать раздаточные материалы
 	Create New Theme Colors	Создание новых цветов темы
 	Create New Theme Fonts	Создание новых шрифтов темы
 	Create a PDF Document	Создать документ PDF
@@ -294,7 +295,7 @@
 	Decimal Tab	По разделителю
 	DeckCraft Presentation (*.deckcraft)	Презентация DeckCraft (*.deckcraft)
 	DeckCraft can't export “{format}”	DeckCraft не может экспортировать в «{format}»
-	DeckCraft can't find “{text}”.	DeckCraft не удаётся найти «{text}».
+	DeckCraft can't find “{text}”.	Не удалось найти «{text}».
 	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	В DeckCraft нет учетных записей: входить не нужно, а ваши презентации остаются на вашем устройстве.
 	DeckCraft is up to date	Установлена последняя версия DeckCraft
 	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft выполняет печать через PDF: файл скачивается и готов к печати из браузера или программы просмотра PDF.
@@ -339,7 +340,7 @@
 	Distributed	Равномерно
 	Divot	Углубление
 	Dk edge	Тёмный край
-	Do not Autofit	Не подгонять автоматически
+	Do not Autofit	Без автоподбора
 	Do not check spelling or grammar	Не проверять орфографию и грамматику
 	Don't show on title slide	Не показывать на титульном слайде
 	Double	Двойная
@@ -348,7 +349,7 @@
 	Draw Table	Нарисовать таблицу
 	Duplicate Selected Slides	Дублировать выделенные слайды
 	Duplicate Slide	Дублировать слайд
-	Duration handle {n}	Маркер длительности {n}
+	Duration handle {n}	Регулятор длительности {n}
 	Duration:	Длительность:
 	E-mail (96 ppi): minimise document size for sharing	Электронная почта (96 ppi): минимальный размер для отправки
 	Edit Alt Text…	Изменить замещающий текст…
@@ -419,7 +420,7 @@
 	Format\nBackground	Формат\nфона
 	Format\nPane	Область\nформатирования
 	Formatting State	Состояние форматирования
-	Forward or Next	Вперёд или следующий
+	Forward or Next	Вперёд (следующий слайд)
 	Fragment	Фрагментировать
 	Frame Slides	Обрамление слайдов
 	Frame shape	Форма рамки
@@ -442,6 +443,7 @@
 	Go to	Перейти
 	Go to Slide	Перейти к слайду
 	Go to slide {n}	Перейти к слайду {n}
+	Grab bag	Список
 	Gradient Range - Accent 1	Градиент — акцент 1
 	Gradient Range - Accent 2	Градиент — акцент 2
 	Gradient Range - Accent 3	Градиент — акцент 3
@@ -464,12 +466,12 @@
 	Handout Master	Образец выдач
 	Handout Placeholders	Образцы раздаточных материалов
 	Handout\nMaster	Образец\nвыдач
-	Handouts (1 slide per page)	Выдачи (1 слайд на странице)
-	Handouts (2 slides per page)	Выдачи (2 слайда на странице)
-	Handouts (3 slides per page)	Выдачи (3 слайда на странице)
-	Handouts (4 slides per page)	Выдачи (4 слайда на странице)
-	Handouts (6 slides per page)	Выдачи (6 слайдов на странице)
-	Handouts (9 slides per page)	Выдачи (9 слайдов на странице)
+	Handouts (1 slide per page)	Раздаточные материалы (1 слайд на странице)
+	Handouts (2 slides per page)	Раздаточные материалы (2 слайда на странице)
+	Handouts (3 slides per page)	Раздаточные материалы (3 слайда на странице)
+	Handouts (4 slides per page)	Раздаточные материалы (4 слайда на странице)
+	Handouts (6 slides per page)	Раздаточные материалы (6 слайдов на странице)
+	Handouts (9 slides per page)	Раздаточные материалы (9 слайдов на странице)
 	Hanging	Выступ
 	Harbor	Гавань
 	Hard edge	Жёсткий край
@@ -499,6 +501,7 @@
 	Hyperlink to:	Гиперссылка на:
 	Icon Gallery	Коллекция значков
 	Icons	Значки
+	in	дюйм.
 	Include hidden slides	Включая скрытые слайды
 	Increase List Level	Увеличить уровень списка
 	Increase {label}	Увеличить {label}
@@ -582,6 +585,7 @@
 	Line Spacing Options…	Параметры междустрочного интервала…
 	Line spacing must be a number	Межстрочный интервал должен быть числом
 	Line with Markers	График с маркерами
+	Link…	Ссылка…
 	List Commands	Список команд
 	List Slides to Reuse	Повторное использование слайдов
 	Lock aspect ratio	Сохранять пропорции
@@ -652,7 +656,7 @@
 	No Glow	Без подсветки
 	No Reflection	Без отражения
 	No Shadow	Без тени
-	No Soft Edges	Без сглаживания краёв
+	No Soft Edges	Без смягчения краёв
 	No accessibility issues found. People with disabilities should not have difficulty reading this document.	Проблем со специальными возможностями не обнаружено. У людей с ограниченными возможностями не должно возникнуть трудностей с чтением этого документа.
 	No comments.	Нет примечаний.
 	No contributor data was built into this copy.	В эту сборку не были включены данные о контрибьюторах.
@@ -722,7 +726,7 @@
 	Outline View	Режим структуры
 	Outline/RTF (*.rtf)	Структура/RTF (*.rtf)
 	Outline/RTF (.rtf)	Структура/RTF (.rtf)
-	Oval ends	Закруглённые концы
+	Oval ends	Овальные наконечники с обеих сторон
 	PDF document (.pdf)	Документ PDF (.pdf)
 	PNG Picture (*.png)	Рисунок PNG (*.png)
 	PNG images (all slides)	Изображения PNG (все слайды)
@@ -737,7 +741,7 @@
 	Paste Special…	Специальная вставка…
 	Paste and Match Formatting	Вставить и объединить форматирование
 	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Вставьте или введите структуру. Строки без отступа станут заголовками слайдов, а строки с отступом табуляции — пунктами списка.
-	Pattern fill	Узорная заливка
+	Pattern fill	Заливка узором
 	Pause animated GIF	Приостановить анимацию GIF
 	Pen Color	Цвет пера
 	Pen Style	Тип пера
@@ -772,7 +776,7 @@
 	Picture Styles	Стили рисунков
 	Picture from File…	Рисунок из файла…
 	Picture layout	Разметка рисунка
-	Picture or texture fill	Рисунок или текстура
+	Picture or texture fill	Заливка рисунком или текстурой
 	Picture source	Источник рисунка
 	Pictures	Рисунки
 	Pictures in album	Рисунки в альбоме
@@ -822,6 +826,7 @@
 	Product Information	Сведения о продукте
 	Program:	Программа:
 	Promote	Повысить уровень
+	pt	пт
 	Put a picture in the selected node's picture placeholder	Поместить рисунок в заполнитель рисунка выбранного узла
 	Quarterly	Квартальный отчёт
 	Quick Access Toolbar	Панель быстрого доступа
@@ -847,8 +852,8 @@
 	Remove All Animations	Удалить все анимации
 	Remove All Sections	Удалить все разделы
 	Remove Animation	Удалить анимацию
-	Remove Less (tighter)	Удалить меньше (ближе)
-	Remove More (looser)	Удалить больше (шире)
+	Remove Less (tighter)	Удалить меньше фона (меньший допуск)
+	Remove More (looser)	Удалить больше фона (больший допуск)
 	Remove Section	Удалить раздел
 	Remove Section & Slides	Удалить раздел и слайды
 	Remove Shape	Удалить фигуру
@@ -901,7 +906,7 @@
 	Revisions	Исправления
 	Rewind after Playing	Перемотать после воспроизведения
 	Ribbon Tab	Вкладка ленты
-	Riblet	Ребро
+	Riblet	Ребристый скос
 	Right Tab	По правому краю
 	Right-click any ribbon button to add it.	Щелкните правой кнопкой мыши любую кнопку на ленте, чтобы добавить ее.
 	Right-to-Left Text Direction	Направление текста справа налево
@@ -1027,7 +1032,7 @@
 	Slides:	Слайды:
 	Slides: choose a range from 1 to {n}	Слайды: укажите диапазон от 1 до {n}
 	Slide…	Слайд…
-	Slope	Скос
+	Slope	Наклон
 	Small (640 px wide)	Малый (ширина 640 пикс.)
 	Small caps	Малые прописные
 	SmartArt Design	Конструктор SmartArt
@@ -1041,11 +1046,12 @@
 	Soft Edges	Сглаживание
 	Soft edge	Сглаженный край
 	Soft round	Мягкое скругление
-	Softmetal	Мягкий металл
+	Softmetal	Металл с мягким блеском
 	Solid	Сплошной
 	Solid fill	Сплошная заливка
 	Solid line	Сплошная линия
 	Sound	Звук
+	Sound:	Звук:
 	Source on GitHub	Исходный код на GitHub
 	Spacing (in):	Интервал (дюймы):
 	Spacing (pt):	Интервал (пт):
@@ -1059,16 +1065,18 @@
 	Split Cells	Разбить ячейки
 	Split\nCells	Разбить\nячейки
 	Square Dot	Квадратная точка
-	Stacked Area	С накоплением
+	Stacked Area	С областями и накоплением
 	Stacked Bar	Линейчатая с накоплением
 	Stacked Column	Гистограмма с накоплением
 	Stacked Line	График с накоплением
+	Standard (4:3)	Стандартный (4:3)
 	Standard Colors	Стандартные цвета
 	Start Automatically	Запускать автоматически
 	Start time (s):	Время начала (с):
+	Start:	Начало:
 	Starter Templates	Начальные шаблоны
-	Stealth end	Скрытая стрелка в конце
-	Still opening {name}	Всё ещё открывается {name}
+	Stealth end	Стреловидный наконечник в конце
+	Still opening {name}	Файл {name} ещё открывается
 	Stock	Биржевая
 	Stop Editing Text	Завершить правку текста
 	Stopped opening {name}	Открытие {name} остановлено
@@ -1132,7 +1140,7 @@
 	This presentation has unsaved changes. Revert goes back to the saved file.	В этой презентации есть несохраненные изменения. Возврат вернет файл к сохраненному состоянию.
 	This slide has no animations	На этом слайде нет анимаций
 	Three a page leaves lines for notes	Три на страницу со строками для заметок
-	Three pt	Три точки
+	Three pt	Трёхточечное
 	Tick at least one slide to insert	Отметьте хотя бы один слайд для вставки
 	Tight	Плотный
 	Tile picture as texture	Расположить рисунок как текстуру
@@ -1150,7 +1158,7 @@
 	Trigger	Триггер
 	Trim	Обрезка
 	Trim Media	Монтаж медиа
-	Two pt	Две точки
+	Two pt	Двухточечное
 	Type Text	Ввод текста
 	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Введите формулу в линейном виде (например, a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
 	Type and organise the diagram's text	Ввод и организация текста схемы
@@ -1158,7 +1166,7 @@
 	Type your text here	Введите текст здесь
 	Up to date	Установлена последняя версия
 	Update automatically	Обновлять автоматически
-	Use Destination Theme	Использовать конечную тему
+	Use Destination Theme	Использовать тему текущей презентации
 	Use Timings	Использовать время показа
 	Use timings, if present	Использовать записанные интервалы (при наличии)
 	User Information	Сведения о пользователе
@@ -1187,13 +1195,13 @@
 	Width (in):	Ширина:
 	Width (pixels):	Ширина (пиксели):
 	Width ({abbr}):	Ширина ({abbr}):
-	Width: 	Ширина: 
+	Width: 	Ширина:
 	Width: enter {min} to {max} pixels	Ширина: введите от {min} до {max} пикселей
 	Window title bar	Заголовок окна
 	With	С
 	With Previous	С предыдущим
 	With:	С:
-	WordArt style {n}	Стиль WordArt {n}
+	WordArt style {n}	Стиль декоративного текста {n}
 	Wrap Text in Shape	Переносить текст по словам в фигуре
 	Wrap text in shape	Переносить текст по словам в фигуре
 	Your name (comments):	Ваше имя (примечания):
@@ -1209,11 +1217,11 @@
 	{label} value	Значение {label}
 	{name}  (dictionary)	{name}  (словарь)
 	{name} options	Параметры {name}
-	{n} pt glow	Подсветка {n} пт
+	{n} pt glow	Свечение {n} пт
 	{path} — this file can't be found	{path} — файл не найден
 	“{font}” isn't used explicitly.	«{font}» не используется явно.
 	“{name}” is not available yet.	«{name}» пока недоступно.
-@plural	First {n} slide|First {n} slides	Первый {n} слайд|Первые {n} слайда|Первые {n} слайдов
+@plural	First {n} slide|First {n} slides	С начала: {n} слайд|С начала: {n} слайда|С начала: {n} слайдов
 @plural	Inserted {n} slide|Inserted {n} slides	Вставлен {n} слайд|Вставлено {n} слайда|Вставлено {n} слайдов
 @plural	Replaced {n} occurrence.|Replaced {n} occurrences.	Заменено {n} вхождение.|Заменено {n} вхождения.|Заменено {n} вхождений.
 @plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} слайд)|{name} ({n} слайда)|{name} ({n} слайдов)
